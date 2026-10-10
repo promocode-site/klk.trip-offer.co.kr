@@ -159,7 +159,7 @@ body{margin:0;background:#EEEAE0;color:#1C1E22;-webkit-text-size-adjust:100%}
 .kx-cut span:first-child{padding-left:0;color:#1C1E22;font-weight:800}
 .kx-cut span:last-child{padding-right:0}
 .kx-ft{background:#1C1E22;color:#D9D4C7;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;padding:44px 20px 30px;word-break:keep-all;border-top:2px dashed #5B6470}
-.kx-ft-in{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:28px}
+.kx-ft-in{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.3fr) repeat(4,minmax(0,1fr));gap:28px}
 .kx-ft p{margin:0}
 .kx-fn{font-size:18px;font-weight:900;color:#FFFDF8;margin-bottom:10px!important;letter-spacing:-.02em}
 .kx-ft-about{font-size:13.5px;line-height:1.75}
@@ -169,6 +169,14 @@ body{margin:0;background:#EEEAE0;color:#1C1E22;-webkit-text-size-adjust:100%}
 .kx-ft a{color:#D9D4C7;font-size:13.5px;text-underline-offset:3px}
 .kx-ft-bt{max-width:1080px;margin:30px auto 0;padding-top:16px;border-top:1px solid #3A3D44;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12.5px}
 .kx-top{font-weight:700}
+.kx-pg{margin:-14px 0 0}
+.kx-pg ul{display:flex;gap:2px;margin:0;padding:0;list-style:none;overflow-x:auto;scrollbar-width:none}
+.kx-pg ul::-webkit-scrollbar{display:none}
+.kx-pg a{display:block;padding:11px 14px 10px;color:#D9D4C7;text-decoration:none;font-size:14px;font-weight:700;white-space:nowrap;border-radius:3px 3px 0 0}
+.kx-pg a:hover{color:#FFFDF8;text-decoration:underline;text-underline-offset:4px}
+.kx-pg a[aria-current="page"]{background:#FFFDF8;color:#1C1E22;text-decoration:none}
+.kx-more{display:block;max-width:360px;margin:26px auto 0;box-sizing:border-box;text-align:center;text-decoration:none;border:1.5px solid #1C1E22;background:#FFFDF8;color:#1C1E22;padding:12px 10px;font-size:14.5px;font-weight:700;border-radius:2px}
+.kx-more:hover{text-decoration:underline;text-underline-offset:3px}
 @media (max-width:860px){
 .kx-tk{grid-template-columns:1fr}
 .kx-stub{border-left:0;border-top:2px dashed #9A958A;flex-direction:row;align-items:center;flex-wrap:wrap}
@@ -182,6 +190,8 @@ body{margin:0;background:#EEEAE0;color:#1C1E22;-webkit-text-size-adjust:100%}
 }
 @media (max-width:640px){
 .kx-hd{padding:20px 16px 0}
+.kx-pg{margin-top:-8px}
+.kx-pg a{padding:10px 12px 9px;font-size:13.5px}
 .kx-main{padding:20px 16px 18px}
 .kx-hd h1{font-size:30px}
 .kx-nums{grid-template-columns:1fr 1fr}
@@ -206,6 +216,9 @@ body{margin:0;background:#EEEAE0;color:#1C1E22;-webkit-text-size-adjust:100%}
 <!-- ===== 헤더 ===== -->
 <header class="kx-hd">
 <div class="kx-hd-in">
+<nav class="kx-pg" aria-label="사이트 메뉴">
+<ul><li><a href="./" aria-current="page">홈</a></li><li><a href="coupon/">클룩 쿠폰</a></li><li><a href="card-discount/">클룩 카드할인</a></li></ul>
+</nav>
 <div class="kx-tk">
 <div class="kx-main">
 <p class="kx-kick">KLOOK DISCOUNT</p>
@@ -807,6 +820,8 @@ body{margin:0;background:#EEEAE0;color:#1C1E22;-webkit-text-size-adjust:100%}
 
 <p class="kp-note">쿠폰과 할인코드를 한 예약에 함께 쓸 수 있는지는 <a href="#faq">클룩 할인코드 FAQ</a>에, 카드사·간편결제 할인은 <a href="#cards">클룩 카드 할인</a>에 따로 정리했습니다.</p>
 
+<a class="kx-more" href="coupon/">클룩 쿠폰 전체 보기</a>
+
 </div>
 </section>
 
@@ -1062,6 +1077,8 @@ body{margin:0;background:#EEEAE0;color:#1C1E22;-webkit-text-size-adjust:100%}
 </table>
 
 <p class="kq-note">결제 화면에서 통화를 달러로 바꾸는 위치는 <a href="#howto">클룩 할인코드 사용 방법</a>에, 카드 할인코드와 일반 할인코드·쿠폰을 함께 쓸 수 있는지는 <a href="#faq">클룩 할인코드 FAQ</a>에 정리했습니다.</p>
+
+<a class="kx-more" href="card-discount/">클룩 카드할인 전체 보기</a>
 
 </div>
 </section>
@@ -1628,7 +1645,7 @@ body{margin:0;background:#EEEAE0;color:#1C1E22;-webkit-text-size-adjust:100%}
 .upd-log-list li{display:flex;gap:14px;align-items:baseline;padding:11px 0;border-top:1px solid rgba(var(--upd-rgb),.14)}
 .upd-log-list li:first-child{border-top:0}
 .upd-log-list time{flex:0 0 auto;font:800 12.5px/1.6 ui-monospace,Menlo,Consolas,monospace;color:var(--upd-c)}
-.upd-log-list p{font-size:14px;line-height:1.6}
+.upd-log-list p{font-size:14px;line-height:1.6;min-width:0;overflow-wrap:anywhere}
 @media (max-width:640px){.upd-log-title{font-size:19px}.upd-log-list li{flex-direction:column;gap:2px}}
 </style>
 </main>
@@ -1648,6 +1665,12 @@ body{margin:0;background:#EEEAE0;color:#1C1E22;-webkit-text-size-adjust:100%}
 <p class="kx-ft-h">여행 할인코드</p>
 <ul><li><a href="https://agd-offer.co.kr/">아고다 할인코드</a></li><li><a href="https://trip.agd-offer.co.kr/">트립닷컴 할인코드</a></li><li><a href="https://hts.agd-offer.co.kr/">호텔스닷컴 할인쿠폰</a></li><li><a href="https://exp.agd-offer.co.kr/">익스피디아 쿠폰</a></li><li><a href="https://kkd.agd-offer.co.kr/">KKday 할인쿠폰</a></li><li><a href="https://mrt.agd-offer.co.kr/">마이리얼트립 할인쿠폰</a></li><li><a href="https://klk.agd-offer.co.kr/">클룩 할인코드 모음</a></li><li><a href="https://fft.agd-offer.co.kr/">파페치 쿠폰</a></li></ul>
 </div>
+<!--@FOOTER-LINKS-->
+<div>
+<p class="kx-ft-h">다른 할인코드</p>
+<ul><li><a href="tripcom/">트립닷컴 할인코드</a></li><li><a href="agoda/">아고다 할인코드</a></li><li><a href="myrealtrip/">마이리얼트립 할인코드</a></li><li><a href="hotelscom/">호텔스닷컴 할인코드</a></li><li><a href="kkday/">kkday 할인코드</a></li><li><a href="rakutentravel/">라쿠텐트래블 할인코드</a></li><li><a href="usimsa/">유심사 할인쿠폰</a></li></ul>
+</div>
+<!--@/FOOTER-LINKS-->
 <div>
 <p class="kx-ft-h">클룩 할인 블로그</p>
 <ul><li><a href="https://klk.trip-offer.co.kr/blog/">클룩 할인 블로그</a></li><li><a href="https://app.ac/obC5Xql13" target="_blank" rel="nofollow sponsored noopener">클룩 예약하기</a></li></ul>
